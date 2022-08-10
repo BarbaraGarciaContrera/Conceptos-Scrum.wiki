@@ -1,0 +1,3 @@
+La comunicación entre los miembros del equipo distó de ser lo suficientemente fluida y rápida, no obstante sirvió a los fines de las tareas que el equipo tuvo que realizar dentro del sprint. Por otro lado no todos los participantes del equipo realizaron su parte en el tiempo asignado. En vista de esto se propone para los siguientes sprints mejorar la comunicación entre los integrantes del equipo y respetar las fechas estipuladas para la realización del sprint. Las herramientas a utilizar para alcanzar estos objetivos consistirán en reuniones semanales para asegurar una comunicación fluida y una correcta distribución de las tareas a realizar dentro del sprint. A su vez servirán como espacios para resolver dudas y debatir mediante intercambio de ideas.
+
+
