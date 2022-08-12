@@ -10,15 +10,18 @@ Las páginas web contenían información sobre las mascotas  y además, los dato
 
 Cabe aclarar que para elaborar dichas páginas no se había pedido consentimiento, ni se había comunicado a la Dirección Nacional de Protección de Datos Personales.
 
-1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
-Se ha cometido un delito informático por parte del programador web al publicar los datos personales de los dueños de las mascotas sin pedir previamente su consentimiento, además de que el cliente no le había pedido que hiciera eso. Si bien no fue adrede, sigue constituyendo un delito que es resultado de la negligencia del programador.
+1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?
+
+**Se ha cometido un delito informático por parte del programador web al publicar los datos personales de los dueños de las mascotas sin pedir previamente su consentimiento, además de que el cliente no le había pedido que hiciera eso. Si bien no fue adrede, sigue constituyendo un delito que es resultado de la negligencia del programador.**
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
-Fue vulnerada la ley 25.326 de Protección de los Datos Personales.
+
+**Fue vulnerada la ley 25.326 de Protección de los Datos Personales.
 
 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
-Podría hacer la denuncia en la dependencia policial más cercana a mi domicilio. Los podría denunciar porque han vulnerado mi privacidad al distribuir mis datos personales sin mi consentimiento.
+
+**Podría hacer la denuncia en la dependencia policial más cercana a mi domicilio. Los podría denunciar porque han vulnerado mi privacidad al distribuir mis datos personales sin mi consentimiento.
 
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?. 
 
-El principal responsable sería el dueño de la veterinaria porque no fue claro en las instrucciones que le dio al programador sobre lo que tenía que hacer, y sobretodo porque le dio acceso a datos personales de sus clientes sin pedirles permiso previamente. El programador también es responsable, aunque en menor medida que el dueño, porque fue el que efectivamente publicó los datos privados cuando no le habían dicho que hiciera eso. Los dueños de las mascotas y el servidor consideramos que no poseen ninguna responsabilidad en este asunto.
+**El principal responsable sería el dueño de la veterinaria porque no fue claro en las instrucciones que le dio al programador sobre lo que tenía que hacer, y sobretodo porque le dio acceso a datos personales de sus clientes sin pedirles permiso previamente. El programador también es responsable, aunque en menor medida que el dueño, porque fue el que efectivamente publicó los datos privados cuando no le habían dicho que hiciera eso. Los dueños de las mascotas y el servidor consideramos que no poseen ninguna responsabilidad en este asunto.**
