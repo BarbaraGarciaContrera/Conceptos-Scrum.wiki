@@ -16,11 +16,11 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
-**Fue vulnerada la ley 25.326 de Protección de los Datos Personales.
+**Fue vulnerada la ley 25.326 de Protección de los Datos Personales.**
 
 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
 
-**Podría hacer la denuncia en la dependencia policial más cercana a mi domicilio. Los podría denunciar porque han vulnerado mi privacidad al distribuir mis datos personales sin mi consentimiento.
+**Podría hacer la denuncia en la dependencia policial más cercana a mi domicilio. Los podría denunciar porque han vulnerado mi privacidad al distribuir mis datos personales sin mi consentimiento.**
 
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?. 
 
