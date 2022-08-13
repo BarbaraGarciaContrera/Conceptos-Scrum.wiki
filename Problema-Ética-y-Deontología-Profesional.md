@@ -16,7 +16,7 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 2) Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
-**Fue vulnerada la ley 25.326 de Protección de los Datos Personales.**
+**Fue vulnerada la ley 25.326 de Protección de los Datos Personales, y la ley 26.388 publicar indebidamente una comunicación electrónica no destinada a la publicidad cuando esto cause perjuicio a otros..**
 
 3) Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
 
